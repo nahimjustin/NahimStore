@@ -1,0 +1,101 @@
+/* Reset some default styles */
+* {
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: blanchedalmond;
+    color: black;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/*Header */
+header {
+    background-color: black;
+    color: black;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+        margin: 0;
+        font-size: 32px;
+}
+
+nav a {
+    color: orange;
+}
+
+/*Main content */
+main {
+    margin: 20px auto;
+    max-width: 1000px;
+    background: white;
+    padding: 20px;
+    border-radius: 30px;
+}
+
+
+.product { 
+    width: 150px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px;
+    text-align: center;
+    display: inline-block;
+}
+
+.product img { 
+    width: 100%;
+    height: auto;
+}
+
+
+.search-container {
+      text-align: right;
+      margin: 10px;
+} 
+
+
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: burlywood;
+    color: black;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+/*Contact section */
+.contact {
+    margin-top: 30px;
+}
+
+.contact a {
+    color: blue;
+    text-decoration: underline;
+}
+
+/*Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+footer a  {
+    color: aqua;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
